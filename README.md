@@ -1,4 +1,4 @@
-## OpenELIS Global2 FHIR Implementation Guide 
+# frpuccino
 
 ### Overview
 An Implementation Guide covering the OpenELIS GLOBAL2 implementation of FHIR
